@@ -13,13 +13,6 @@ La aplicación registra préstamos de kits de limpieza dentro del laboratorio. C
 - Cantidad de kits
 - Estado del préstamo
 
-## Nivel del ejercicio
-Este ejercicio es para **extraordinario**. Mantiene el mismo mecanismo del examen anterior, pero con un contexto distinto y una validación numérica sencilla.
-
-La diferencia principal es que ahora deben validar un campo numérico:
-- `Cantidad de kits` no debe estar vacía
-- `Cantidad de kits` debe ser un número entero mayor que 0
-- `Cantidad de kits` debe estar en un rango permitido de **1 a 4**
 
 ## Tecnologías
 - Java 21 Temurin
